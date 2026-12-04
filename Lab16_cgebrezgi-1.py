@@ -27,3 +27,9 @@ with open("OHUR.csv") as f:
         dates.append(date)
         rates.append(rate)
 
+        plt.plot(dates, rates, color="blue")
+plt.title("Ohio Unemployment (by Month): 1976 - 2022")
+plt.xlabel("Date")
+plt.ylabel("Unemp Rate")
+plt.savefig("ohio_unemployment.png")
+
